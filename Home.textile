@@ -1,13 +1,12 @@
-Welcome to the CHATDOC wiki!
-Hospital Management System overview
+Health care and Hospital Management System
 
 
 •	The project maintains two levels of users: - 
-              •  Administrator Level-Doctor, hospital, clinic.
-              •  Patient Level
+                     •  Administrator Level-Doctor, hospital, clinic.
+                     •  Patient Level
 •	Main facilities available in this project are: - 
-              • Maintaining records of indoor/outdoor patients. 
-              • Maintaining patient’s diagnosis details, advised tests to be done. 
+        • Maintaining records of indoor/outdoor patients. 
+        • Maintaining patient’s diagnosis details, advised tests to be done. 
 •	 Maintaining the in billing and out billing. With forms.
 •	 Room facilities. 
       • Maintaining patient’s injection entry records. 
